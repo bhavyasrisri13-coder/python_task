@@ -1,0 +1,131 @@
+##DICTIONARY METHOD :
+
+##1.Write a Python script to add a key to a dictionary
+
+dic = {1: 10,2: 20}
+dic[3]=30
+print(dic)
+
+
+##2.Write a Python script to concatenate the following dictionaries to create a new one.
+##Sample Dictionary :
+##Dic1={1:10, 2:20}
+##Dic2={3:30, 4:40}
+##Dic3={5:50,6:60}
+
+dic1={1:10, 2:20}
+dic2={3:30, 4:40}
+dic3={5:50, 6:60}
+
+dic4={}
+
+dic4.update(dic1)
+dic4.update(dic2)
+dic4.update(dic3)
+
+print(dic4)
+
+
+##3.Write a Python program to iterate over dictionaries using for loops.
+
+dic = {1: 10,2: 20,3: 30}
+
+for key, value in dic.items():
+    print(key, value)
+
+
+##4.Write a Python script to print a dictionary where the keys are numbers between 1 and 15 (both included) and the values are the square of the keys.
+## Sample Dictionary
+##{1: 1, 2: 4, 3: 9, 4: 16, 5: 25, 6: 36, 7: 49, 8: 64, 9: 81, 10: 100, 11: 121, 
+##12: 144, 13: 169, 14: 196, 15: 225}
+
+dic={}
+
+for i in range(1,16):
+    dic[i]=i*i
+
+print(dic)
+
+##5.Write a Python script to merge two Python dictionaries.
+
+dic1={1: 10,2: 20}
+dic2={3: 30,4: 40}
+
+dic1.update(dic2)
+
+print(dic1)
+
+
+
+##6.Write a Python program to sum all the values in a dictionary.
+
+dic={1: 10,2: 20}
+
+total = sum(dic.values())
+
+print("sum", total)
+
+
+##7.Write a Python program to map two lists into a dictionary
+
+key=[1,2,3]
+values=[10,20,30]
+
+dic=dict(zip(key, values))
+
+print(dic)
+
+
+##8.Write a Python program to remove duplicates from the dictionary.
+
+dic={1: 10, 2: 20, 3: 19, 4: 30}
+
+result={}
+
+for key, value in dic.items():
+    if value not in result.values():
+        result[key] = value
+
+print(result)
+
+
+##9.Write a Python program to get the key, value and item in a dictionary
+
+dic = {1: 10, 2: 20, 3: 30, 4: 40, 5: 50}
+
+print("Keys:",dic.keys())
+print("Values:",dic.values())
+print("Items:",dic.items())
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
