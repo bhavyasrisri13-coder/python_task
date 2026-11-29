@@ -1,0 +1,443 @@
+'''##IF TASK
+##1.Check if number is greater than 100
+m=173
+if m>=100:
+    print("Number is greater than 100")
+    
+##2.Check if number is less than 0
+mark=73
+if mark>=0:
+    print("The mark is greter than 0")
+
+##3.Check if a character is ‘A’
+name="A"
+if name=="A":
+    print("Nameis A")
+    
+##4.Check if a number is divisible by 7
+o=35
+if o%7==0:
+    print("Divisible by 7")
+    
+##5.Check if marks are exactly 100
+mark=100
+if mark==100:
+    print("Mark is equal")
+    
+##6.Check if a string length is more than 5
+name="Bhavyasri"
+if len(name)>5: 
+    print("string length is more than 5")
+    
+##7.Check if a number ends with digit 5
+m=555
+if m%5==5:
+    print("end with digit 5")
+    
+##8.Check if salary is equal to 25,000
+salary=35000
+if salary==35000:
+    print("salary is equai to 35000")
+
+##9.Check if user entered correct PIN (only check, no else)
+pin=12345
+if pin==12345:
+    print("correct pin")
+
+##IF ELSE:
+##1.Check if number is greater than 50 or not
+m=80
+if m>50:
+    print("Number is greater than 50")
+else:
+    print("Number is not geeater than 50")
+
+
+m=80
+if m>100:
+    print("Number is greater than 50")
+else:
+    print("Number is not geeater than 50")
+
+##2.Check if number is divisible by 9 or not
+div=45
+if div%9==0:
+    print("Number is divisible by 9")
+else:
+    print("Number is not divisible by 9")
+    
+##3.Compare two strings (equal or not)
+str1=input("Enter first string: ")
+str2=input("Enter second string: ")
+if str1 == str2:
+    print("String is equal")
+else:
+    print("String is not equal")
+    
+##4.Check if age is above 60 (senior) or not
+age=20
+if age>=60:
+    print("senoir citizen")
+else:
+    print("not a senoir citizen")
+ 
+##5.Check if number is two-digit or not    
+num=int(input("Enter a number: "))
+
+if 10 <= num >= 99:
+    print("Number is two-digit")
+else:
+    print("Number is not two-digit")
+
+##6.Check if character is alphabet or not
+
+ch=input("Enter a character: ")
+
+if ch.isalpha():
+    print("Character is an alphabet")
+else:
+    print("Character is not an alphabet")
+
+
+##7.Check if total purchase > 1000 for free delivery
+
+purchase=int(input("Enter total purchase: "))
+ 
+if purchase>1000:
+    print("Free delivery")
+else:
+    print("Delivery charge applicable")
+
+
+##8.Check if student attendance ≥ 75% or not
+
+m=float(input("Enter attendance percentage: "))
+
+if m>=75:
+    print("Eligible")
+else:
+    print(" Not eligible")
+  
+##9.Check if username matches stored username
+
+username=input("Enter the username: ")
+
+stored_username = "admin"
+
+if username == stored_username:
+    print("Username match")
+else:
+    print("Username not match")
+
+##10.Check if number is multiple of 4 or not
+
+num = int(input("Enter a number: "))
+
+if num % 4 == 0:
+    print("Number is a multiple of 4")
+else:
+    print("Number is not a multiple of 4")
+    
+##11.Check if password equals "admin123"
+password = input("Enter password: ")
+
+if password == "admin123":
+    print("Password is correct")
+else:
+    print("Password is incorrect")
+
+##if-else if- else task
+
+##1.Determine season based on month number
+
+month=int(input("Enter month number: "))
+
+if month in [12,1,2]:
+    print("Winter")
+elif month in [3,4,5]:
+    print("Summer")
+elif month in [6,7,8,9]:
+    print("Monsoon")
+elif month in [10,11]:
+    print("Autumn")
+else:
+    print("Invalid month")
+
+##2.Check type of quadrilateral (square, rectangle, other)
+
+length=int(input("Enter length: "))
+breath=int(input("Enter breath: "))
+
+if length == breath:
+    print("square")
+elif length != breath:
+    print("Rectangle")
+else:
+    print("Other")
+
+##3.Find smallest of three numbers
+
+a=int(input("Enter first number: "))
+b=int(input("Enter second number: "))
+c=int(input("Enter third number: "))
+
+if a<= b and a<= c:
+    print("smallest=", a)
+elif b<= a and b<=c:
+    print("smallest=", b)
+else:
+    print("smallest=", c)
+
+
+##4.Assign performance rating (Excellent, Good, Average, Poor)
+
+mark=int(input("Enter the mark: "))
+
+if mark>=90:
+    print("Excellent")
+elif mark>=75:
+    print("Good")
+elif mark>=55:
+    print("Averge")
+else:
+    print("Poor")
+
+
+##4.Find largest among four numbers
+
+a=int(input("Enter first number: "))
+b=int(input("Enter second number: "))
+c=int(input("Enter third number: "))
+d=int(input("Enter four number: "))
+
+if a>=b and a>=c and a>=d:
+    print("is largest")
+elif b>=c and b>=d:
+    print("is largest")
+elif c>=d:
+    print("is largest")
+else:
+    print(d, "is largest")
+
+    
+##5.Classify temperature (Freezing, Cold, Warm, Hot)
+
+temp=int(input("Enter the temperature: "))
+
+if temp<=0:
+    print("Freezing")
+elif temp<=20:
+    print("Cold")
+elif temp<=50:
+    print("Warm")
+else:
+    print("Hot")
+
+
+##6.Check number range (0–10, 11–50, 51–100, >100)
+
+n=int(input("Enter a number: "))
+
+if n>=0 and n<=10:
+    print("0-10")
+elif n<=50:
+    print("11-50")
+elif n<=100:
+    print("51-100")
+else:
+    print(">100")
+    
+
+##7.Identify input as positive, negative, or zero
+
+a=int(input("Enter a number: "))
+
+if a>0:
+    print("Positive")
+elif a<0:
+    print("negative")
+else:
+    print("zero")
+  
+
+##8.Check cricket score level (Duck, Half-century, Century)
+
+score=int(input("Enter a cricket score: "))
+
+if score==0:
+    print("Duck")
+elif score>=100:
+    print("century")
+elif score>=50:
+    print("Half- century")
+else:
+    print(" Below Half-century")
+
+
+##9.Categorize internet speed (Slow, Medium, Fast)
+
+n=int(input("Enter a internet speed:"))
+
+if n<10:
+    print("Slow")
+elif n<50:
+    print("Medium")
+else:
+    print("Fast")
+
+
+##10.Determ=ine transport type (Bike, Car, Bus, Truck) by wheels
+
+wheels=int(input("Enter a type of wheels:"))
+
+if wheels ==2:
+    print("Bike")
+elif wheels == 4:
+    print("Car")
+elif wheels == 6:
+    print("Bus")
+elif wheels == 8:
+    print("Truck")
+else:
+    print("Unknown transport") 
+          
+
+##11.Categorize exam result (Fail, Pass, Merit, Distinction, Topper)
+
+marks=int(input("Enter a exam result"))
+
+if marks>=99:
+    print("Topper")
+elif marks>=95:
+    print("Distinction")
+elif marks>=75:
+    print("Merit")
+elif marks>=55:
+    print("Pass")
+else:
+    print("Fail")
+
+##12.Classify character (uppercase, lowercase, digit, special)
+
+ch=input("Enter a character:")
+
+if len(ch) !=1:
+    print("Enter only one character")
+elif ch.isupper():
+    print("Uppercase")
+elif ch.islower():
+    print("lowercase")
+elif ch.isdigit():
+    print("Digit")
+else:
+    print("special character")
+
+
+##NESTED IF:
+
+##1.Check if a number is positive → then check if it is even or odd.
+
+n=int(input("Enter a number: "))
+
+if n>0:
+    if n% 2 ==0:
+        print("Positive Even Number")
+    else:
+        print("Positive odd Number")
+else:
+    print("Number is not positive")
+
+
+##2.Check if student passed all subjects → then check if eligible for distinction (average ≥ 75). 
+
+marks1 = int(input("Enter subject 1 marks: "))
+marks2 = int(input("Enter subject 2 marks: "))
+marks3 = int(input("Enter subject 3 marks: "))
+
+average = (marks1 + marks2 + marks3) / 3
+
+if marks1 >= 35 and marks2 >= 35 and marks3 >= 35:
+    print("Passed All Subjects")
+    if average >= 75:
+        print("Eligible for Distinction")
+    else:
+        print("Not Eligible for Distinction")
+else:
+    print("Failed")
+
+
+##3.Check if age ≥ 18 → then check if user has driving license.
+
+age = int(input("Enter your age: "))
+
+if age >=18:
+    license = ("Do you have a driving license? ")
+    if license == "yes":
+        print("You can drive")
+    else:
+        print("Driving license required")
+else:
+    print("You are not eligible by age")
+
+
+##4.Check if login username is correct → then check if password is correct.
+
+username = input("Enter username: ")
+
+if username == "admin":
+    password = input("Enter password: ")
+    if password =="1234":
+        print("Login successful")
+    else:
+        print("Incorrect password")
+else:
+    print("Incorrect userword")
+
+
+##5.Check if number is divisible by 5 → then check if also divisible by 10.
+
+n = int (input("Enter a number: "))
+
+if n%5 == 0:
+    if n%10 == 0:
+        print("Divisible by 5 and 10")
+    else:
+        print("Divisible by 5 only")
+else:
+    print("Not divisible by 5")
+
+
+##6.Check if year is divisible by 4 → then check leap year conditions (divisible by 100 and 400).
+
+year = int(input("Enter a year: "))
+
+if year %4 == 0:
+    if year % 100 == 0:
+        if year %400 ==0:
+            print("Leap year")
+        else:
+            print("Not a leap year")
+    else:
+        print("Leap year")
+else:
+    print("Not a leap year")
+
+
+##7.Check if salary > 30,000 → then check if experience > 5 years for bonus
+
+salary = int(input("Enter salary: "))
+
+if salary > 30000:
+    experience = int(input("Enter experience in years: "))
+    if experience > 5:
+        print("Eligible for Bonus")
+    else:
+        print("Not Eligible for Bonus")
+else:
+    print("Salary is too low for Bonus")
+'''
+
+##8.Check if account balance > 0 → then check if withdrawal amount ≤ balance.
+
+amount = int(input("Enter a number: "))
+
