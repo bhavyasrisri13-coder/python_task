@@ -1,0 +1,139 @@
+##FILE HANDLING
+
+##File Handling:
+
+##Read
+
+f=open(r"C:\Users\bhavy\OneDrive\Desktop\demo.txt.txt","r")
+print(f.read())
+
+file=open(r"C:\Users\bhavy\OneDrive\Desktop\demo.txt.txt","r")
+print(f.readlines())
+
+##Write:
+
+f=open(r"C:\Users\bhavy\OneDrive\Desktop\demo.txt.txt","w")
+f.write("Hello kavi and Ajay")
+
+f=open(r"C:\Users\bhavy\OneDrive\Desktop\demo.txt.txt","r")
+print(f.readlines())
+f.close()
+
+
+##append
+
+f=open(r"C:\Users\bhavy\OneDrive\Desktop\demo.txt.txt","a")
+f.write("Welcome to python")
+
+f=open(r"C:\Users\bhavy\OneDrive\Desktop\demo.txt.txt","r")
+print(f.readlines())
+f.close()
+
+
+## create new file
+
+f=open(r"C:\Users\bhavy\OneDrive\Desktop\new file.txt.txt","a")
+f.write("All is well")
+
+f=open(r"C:\Users\bhavy\OneDrive\Desktop\new file.txt.txt","r")
+print(f.readlines())
+f.close()
+
+
+##Exception handling + File handling
+
+try:
+    file=open(r"C:\Users\bhavy\OneDrive\Desktop\new file.txt.txt","r")
+    print(file.read())
+    file.close()
+
+except NotFoundError:
+    print("File does not exist")
+
+
+
+##text file modes:
+
+##Read and Write
+
+with open(r"C:\Users\bhavy\OneDrive\Desktop\demo.txt.txt","r+")as file:
+    print(file.read())
+
+
+##Write
+
+with open(r"C:\Users\bhavy\OneDrive\Desktop\demo.txt.txt","w+")as file:
+    print(file.read())
+
+
+##append
+
+with open(r"C:\Users\bhavy\OneDrive\Desktop\demo.txt.txt","a+")as file:
+    file.write("\n Welcome")
+    file.seek(0)
+    print(file.read())
+
+
+##Binary
+
+##rb:
+
+
+with open(r"C:\Users\bhavy\OneDrive\Desktop\demo.txt.txt","rb")as file:
+    print(file.read())
+
+
+##wb:
+
+
+with open(r"C:\Users\bhavy\OneDrive\Desktop\wb.txt.txt","wb")as file:
+    file.write(b"Hello")
+
+with open(r"C:\Users\bhavy\OneDrive\Desktop\wb.txt.txt","rb")as file:
+    print(file.read())
+
+
+##ab
+
+with open(r"C:\Users\bhavy\OneDrive\Desktop\wb.txt.txt","ab")as file:
+    file.write(b"Bhavya")
+
+with open(r"C:\Users\bhavy\OneDrive\Desktop\wb.txt.txt","rb")as file:
+    print(file.read())
+
+##rb+
+
+with open(r"C:\Users\bhavy\OneDrive\Desktop\wb.txt.txt","rb+")as file:
+    print(file.read())
+    file.write(b"Hello")
+
+
+##wb+
+
+with open(r"C:\Users\bhavy\OneDrive\Desktop\wb.txt.txt","wb+")as file:
+    file.write(b"Bhavya")
+    file.seek(0)
+    print(file.read())
+
+
+##Example
+
+name=input("Enter student Name:")
+with open(r"C:\Users\bhavy\OneDrive\Desktop\student.txt.txt","a")as file:
+    file.write(name)
+print("Student saved successfully")
+
+    
+##example 2
+
+amount=input("Enter Amount:")
+with open(r"C:\Users\bhavy\OneDrive\Desktop\student.txt.txt","a")as file:
+    file.write("7000"+amount)
+    print("Transcation saved")
+
+
+with open(r"C:\Users\bhavy\OneDrive\Desktop\student.txt.txt","r")as file:
+    print(file.read())
+
+               
+
