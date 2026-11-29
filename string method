@@ -1,0 +1,315 @@
+
+##string method
+
+##1. Reverse a string.
+
+s="Hello"
+rev=s[::-1]
+print("Reverse=",rev)
+
+
+##2. Check whether a string is palindrome.
+
+s="madam"
+
+if s == s[::-1]:
+    print("Palidrome")
+else:
+    print("Not Palidrome")
+
+##3. Count number of vowels in a string.
+
+s="Welcome Python"
+count = 0
+
+for ch in s:
+    if ch in "aeiouAEIOU":
+        count =+1
+
+print("vowels =", count)
+
+
+##4. Count number of consonants in a string.
+
+s="Hello World"
+count=0
+
+for ch in s:
+    if ch.isalpha() and ch not in "aeiouAEIOU":
+        count +=1
+
+print("consonants =", count)
+        
+##5. Count total characters in a string (without using length()).
+
+s="Hello"
+count=0
+
+for ch in s:
+    count +=1
+
+print("Total character =", count)
+
+
+##6. Convert string to uppercase without using toUpperCase()
+
+
+s="hello"
+result=""
+
+for ch in s:
+    if 'a' <= ch <='z':
+        result += chr(ord(ch)-32)
+    else:
+        result +=ch
+print(result)
+
+
+##7. Convert string to lowercase without using toLowerCase().
+
+s="HELLO"
+result=""
+
+for ch in s:
+    if 'A' <= ch <='Z':
+        result += chr(ord(ch)+32)
+    else:
+        result +=ch
+print(result)
+
+
+##8. Remove spaces from a string
+
+s = "Hello World"
+result = s.replace(" ","")
+
+print(result)
+
+
+##9. Count number of words in a string.
+
+
+s="Hello World Python"
+words =s.split()
+
+print("Worlds =", len(words))
+
+
+##10. Find first occurrence of a character
+
+s= "Hello"
+ch='l'
+
+pos = s.find(ch)
+
+print("Position=", pos)
+
+
+##11. Find last occurrence of a character
+
+
+s= "Hello World"
+ch = 'l'
+
+pos = s.rfind(ch)
+
+print("Last Position =", pos)
+
+
+##12. Replace all spaces with hyphen (-).
+
+s= "Hello World"
+
+result = s.replace(" ", "Python")
+
+print(result)
+
+
+##13. Check whether string contains only digits.
+
+s= "12345"
+
+if s.isdigit():
+    print("Only Digits")
+
+else:
+    print("Not Only Digits")
+
+
+##14. Compare two strings without using equals().
+
+s1="Hello"
+s2="Hello"
+
+if s1 > s2 or s1 < s2:
+    print("Not Equal")
+
+else:
+    print("Equal")
+
+##15. Concatenate two strings without using + operator.
+
+s1="Hello"
+s2="World"
+
+result= "{}{}".format(s1,s2)
+
+print(result)
+
+
+##16. Remove duplicate characters from string
+
+s= "programming"
+result=""
+
+for ch in s:
+    if ch not in result:
+        result +=ch
+
+print(result)
+
+##17. Find frequency of each character.
+
+
+s = "hello"
+
+for ch in s:
+    if ch not in s[:s.index(ch)]:
+        print(ch, "=", s.count(ch))
+
+
+##18. Find largest word in a sentence.
+
+s = "Python is very easy"
+words = s.split()
+
+largest = max(words, key=len)
+
+print("Largest Word =", largest)
+
+
+##19. Count uppercase, lowercase, digits, special characters
+
+
+s = "Hello@123"
+u = l = d = sp = 0
+
+for ch in s:
+    if ch.isupper():
+        u += 1
+    elif ch.islower():
+        l += 1
+    elif ch.isdigit():
+        d += 1
+    else:
+        sp += 1
+
+print("Uppercase =", u)
+print("Lowercase =", l)
+print("Digits =", d)
+print("Special Characters =", sp)
+
+
+##20. Reverse each word in a sentence.
+
+s = "Hello World"
+words = s.split()
+
+result = []
+
+for word in words:
+    result.append(word[::-1])
+
+print(" ".join(result))
+
+##21. Check whether two strings are anagrams.
+
+s1 = "listen"
+s2 = "silent"
+
+if sorted(s1) == sorted(s2):
+    print("Anagram")
+else:
+    print("Not Anagram")
+
+
+##22. Remove a specific character from string
+
+s = "hello"
+ch = 'l'
+
+result = s.replace(ch, "")
+
+print(result)
+
+
+##23. Find second most frequent character.
+
+
+s = "aabbccc"
+
+chars = set(s)
+freq = []
+
+for ch in chars:
+    freq.append((s.count(ch), ch))
+
+freq.sort(reverse=True)
+
+print("Second Most Frequent =", freq[1][1])
+
+
+##24. Print all substrings of a string.
+
+s = "abc"
+
+for i in range(len(s)):
+    for j in range(i + 1, len(s) + 1):
+        print(s[i:j])
+
+
+##25. Find longest substring without repeating characters.
+
+
+s = "abcabcbb"
+result = ""
+
+for ch in s:
+    if ch not in result:
+        result += ch
+
+print("Longest Substring =", result)
+
+
+##26. Implement string compression (aaabb → a3b2)
+
+
+s = "aaabb"
+result = ""
+
+for ch in s:
+    if ch not in result:
+        result += ch + str(s.count(ch))
+
+print(result)
+
+
+##27. Find first non-repeating character
+
+
+s = "aabbcde"
+
+for ch in s:
+    if s.count(ch) == 1:
+        print("First Non-Repeating =", ch)
+        break
+
+
+
+
+
+
+
+
+
+
