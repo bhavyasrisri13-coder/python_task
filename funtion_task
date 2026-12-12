@@ -1,0 +1,226 @@
+#functions
+
+#1Create a function to check whether a number is positive, negative, or zero.
+def num(n):
+    if n > 0:
+        print("positive")
+    elif n<0:
+        print("negative")
+    else:
+        print("zero")
+num(10)
+
+#2Develop a function to determine whether a given year is a leap year.
+def leap(year):
+    if year % 4 == 0 and year % 100 != 0:
+        print("Leap Year")
+    else:
+        print("Not a Leap Year")
+
+y = int(input("Enter a year: "))
+leap(y)
+
+#3Implement a function to find the largest among three numbers.
+def largest(a,b,c):
+    if a>b and a>c:
+        print("a is largest")
+    elif b>a and b>c:
+        print("b is largest")
+    else:
+        print("c is largest")
+largest(10,20,30)
+
+#4 Write a function to check whether a number is even or odd.
+def check(num):
+    if num %2==0:
+        print("even")
+    else:
+        print("odd")
+check(22)
+
+#5 Design a function to assign grades based on student marks.
+
+def grade(mark):
+    if mark >90:
+        print("A grade")
+    elif mark>80:
+        print("B grade")
+    elif mark>70:
+        print("C grade")
+    else:
+        print("Fail")
+grade(88)
+    
+#6 Create a function to print the multiplication table of a given number.
+
+def table(num):
+    for i in range (1,11):
+        print(num, "x", i, "=", num*i)
+table(5)
+
+#7 Create a function to check whether a number is zero.
+
+def fun(num):
+    if num==0:
+        print("Equal to zero")
+    else:
+        print("Not equal to zero")
+fun(0)
+
+#8 Create a function to check if number is prime.
+def prime(n):
+    if n > 1 and n % 2 != 0 or n == 2:
+        print("Prime Number")
+    else:
+        print("Not Prime Number")
+
+prime(5)
+
+#10 Develop a function to calculate the factorial of a number using loops.
+def fac(n):
+    f=1
+    for i in range(1,n+1):
+        f=f*i
+    print(f)
+fac(5)
+
+#11 Implement a function to generate the Fibonacci series up to N terms.
+def fibonacci(n):
+    a = 0
+    b = 1
+
+    for i in range(n):
+        print(a)
+        c = a + b
+        a = b
+        b = c
+
+fibonacci(5)
+
+#12 Write a function to find the sum of all natural numbers up to N.
+def total(n):
+    s = 0
+    for i in range(1, n+1):
+        s = s + i
+    print(s)
+
+total(5)
+
+#13 Create a function to count the digits in a given number.
+
+def count(n):
+    print(len(str(n)))
+
+count(12345)
+
+#14 Implement a function to reverse a string.
+
+def reverse(s):
+    print(s[::-1])
+
+reverse("Hello")
+
+#15 Create a function to check whether a string is a palindrome.
+def palindrome(x):
+    if x == x[::-1]:
+        print("Palindrome")
+    else:
+        print("Not Palindrome")
+
+palindrome("madam")
+
+#16 Develop a function to count vowels in a string.
+
+def vowels(s):
+    count = 0
+    for i in s:
+        if i in "aeiou":
+            count = count + 1
+
+    print(count)
+vowels("apple")
+
+
+#17 Write a function to find the frequency of characters in a string.
+def frequency(s):
+    for i in s:
+        print(i, s.count(i))
+frequency("apple")
+
+#18 Create a function to count the number of words in a sentence.
+def count_words(s):
+    words = s.split()
+    print(len(words))
+
+count_words("I love Python")
+
+
+##lambda tasks
+    
+##1. Lambda to find square of a number.
+
+squre=lambda x:x*x
+print(squre(5))
+
+# 2. Lambda to check even or odd.
+integer=lambda y: "even" if y%2==0 else "odd"
+print(integer(33))
+
+#3. Lambda to find maximum of two numbers.
+
+maximum= lambda a,b: a if a>b else b
+l=maximum(22,33)
+print("maximum value:",l)
+
+#4. Lambda to calculate cube
+
+cube=lambda m:m*m*m
+print(cube(3))
+
+#5. Lambda to check positive or negative.
+num=lambda z:"Positive" if z>0 else "Negative"
+print(num(-2))
+
+#6. Lambda to add two numbers.
+add=lambda a,b:a+b
+print(add(1,2))
+
+#7. Lambda to sort list of tuples by second value
+
+#8. Lambda with filter() to get even numbers.
+li=[11,22,33,44,55,66,77]
+result=list(filter(lambda a: a%2==0,li))
+print(result)
+
+#9. Lambda with filter() to get vowels from string.
+word="Divyasri"
+to_get=list(filter(lambda r:r in "aeiou",word))
+print(to_get)
+
+#10. Lambda with map() to square list elements.
+li=[1,2,3,4,5]
+result=list(map(lambda a:a*a ,li))
+print(result)
+
+#11. Lambda with map() to convert lowercase to uppercase.
+words = ["hello", "python"]
+result = list(map(lambda x: x.upper(), words))
+print(result)
+
+#12. Lambda with reduce() to find sum of list.
+
+#13. Lambda with reduce() to find product of list.
+
+#14. Lambda to check string length > 5.
+check = lambda x: len(x) > 5
+print(check("Python"))
+
+
+##Recursion tasks
+
+#1. Print numbers from 1 to n using recursion.
+
+
+
+
+
